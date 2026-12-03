@@ -22,6 +22,6 @@ preferred-citation:
     name: "Zenodo"
   doi: 10.5281/zenodo.22830947
   url: "https://github.com/proofprotocol/proven-efficacy"
-  license: Apache-2.0
-license: Apache-2.0
+  license: CC-BY-4.0
+license: CC-BY-4.0
 license-url: "LICENSE.md"

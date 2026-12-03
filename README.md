@@ -1,6 +1,6 @@
 # PP-SPEC-027: Proven Efficacy and the Third Axis
 
-**Status:** Published **Author:** Craig Ellrod **Date:** September 18, 2026 **License:** Apache License 2.0
+**Status:** Published **Author:** Craig Ellrod **Date:** September 18, 2026 **License:** CC BY 4.0 (earlier releases Apache License 2.0)
 **Document ID:** PP-SPEC-027 **Maintained by:** Craig Thomas Ellrod
 **Specification URI:** proofprotocol.io **Repository:** github.com/proofprotocol/proven-efficacy
 
