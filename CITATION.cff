@@ -19,7 +19,7 @@ preferred-citation:
   year: 2026
   month: 9
   publisher:
-    name: "Proof Economy Standards Alliance (PESA)"
+    name: "Zenodo"
   doi: 10.5281/zenodo.22830947
   url: "https://github.com/proofprotocol/proven-efficacy"
   license: Apache-2.0

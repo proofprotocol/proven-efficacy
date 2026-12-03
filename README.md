@@ -1,14 +1,14 @@
 # PP-SPEC-027: Proven Efficacy and the Third Axis
 
 **Status:** Published **Author:** Craig Ellrod **Date:** September 18, 2026 **License:** Apache License 2.0
-**Document ID:** PP-SPEC-027 **Maintained by:** Proof Economy™ Standards Alliance (PESA)
+**Document ID:** PP-SPEC-027 **Maintained by:** Craig Thomas Ellrod
 **Specification URI:** proofprotocol.io **Repository:** github.com/proofprotocol/proven-efficacy
 
 **Anchor:** This document is timestamped and anchored via Zenodo, DOI [10.5281/zenodo.22830948](https://doi.org/10.5281/zenodo.22830948), as of the publication date above, establishing public priority for the efficacy-verification distinction defined here, independent of and prior to any adoption by third-party standards bodies.
 
 ## Cite as
 Ellrod, C. (2026). PP-SPEC-027: Proven Efficacy and the Third Axis.
-Proof Economy Standards Alliance. https://doi.org/10.5281/zenodo.22830947
+Zenodo. https://doi.org/10.5281/zenodo.22830947
 
 **NIST Randomness Beacon pulse, retrieved live at commit:**
 
